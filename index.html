@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller Declaración de Renta Personas Naturales AG 2025 | Dairo Impuestos</title>
+<meta name="description" content="Taller en vivo por Zoom: el concepto detrás de cada casilla del formulario 210. 27 al 29 de julio. Con Dairo Borrero Chávez, Contador Público.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taller de Renta Personas Naturales AG 2025 — El concepto detrás de cada casilla">
+<meta property="og:description" content="3 sesiones en vivo por Zoom · 27 al 29 de julio · Con grabaciones, grupo de normativa, herramientas y certificado. Cupos limitados.">
+<meta property="og:image" content="https://dairoborrero.github.io/taller-renta/portada.jpg">
+<meta property="og:url" content="https://dairoborrero.github.io/taller-renta/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --naranja:#FF5836;
+    --naranja-osc:#E8671A;
+    --tinta:#2B2B2B;
+    --gris:#6B6B6B;
+    --linea:#E5E5E5;
+    --crema:#FDF0E8;
+    --fondo:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Hero: la casilla ---------- */
+  header{padding:44px 0 8px}
+  .marca{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.85rem;color:var(--gris)}
+  .marca .b{width:30px;height:30px;background:var(--naranja);color:#fff;border-radius:7px;display:grid;place-items:center;font-family:'Archivo';font-weight:900;font-size:1.05rem}
+  .hero{padding:36px 0 28px}
+  .eyebrow{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--naranja);border:1.5px solid var(--naranja);border-radius:99px;padding:5px 14px;margin-bottom:20px}
+  h1{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 72;font-weight:850;font-size:clamp(2rem,6.2vw,3.3rem);line-height:1.04;letter-spacing:-.01em;margin-bottom:22px}
+  h1 .anio{color:var(--naranja)}
+  .casilla{border:2px solid var(--tinta);border-radius:12px;padding:22px 24px;position:relative;max-width:640px;background:#fff}
+  .casilla::before{content:'210';position:absolute;top:-13px;left:18px;background:var(--tinta);color:#fff;font-family:'Archivo';font-weight:800;font-size:.78rem;padding:3px 11px;border-radius:6px;letter-spacing:.06em}
+  .casilla p{font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(1.05rem,3vw,1.3rem);line-height:1.35}
+  .casilla p em{font-style:normal;color:var(--naranja)}
+  .datos-hero{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+  .chip{background:#F4F4F4;border:1px solid var(--linea);border-radius:9px;padding:9px 15px;font-size:.86rem;font-weight:500}
+  .chip strong{font-weight:600}
+
+  /* ---------- Botones ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--naranja);color:#fff;font-weight:600;font-size:1rem;padding:15px 28px;border-radius:12px;text-decoration:none;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 4px 14px rgba(255,88,54,.28)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 7px 20px rgba(255,88,54,.35)}
+  .btn:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+  .btn svg{flex:none}
+
+  /* ---------- Secciones ---------- */
+  section{padding:38px 0}
+  .titulo-sec{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 78;font-weight:800;font-size:clamp(1.35rem,4vw,1.75rem);margin-bottom:6px}
+  .sub-sec{color:var(--gris);font-size:.93rem;margin-bottom:24px}
+  .raya{width:52px;height:4px;background:var(--naranja);border-radius:2px;margin:10px 0 24px}
+
+  /* Para quién */
+  .publico{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+  .publico div{border:1px solid var(--linea);border-radius:11px;padding:16px 18px;font-size:.92rem;background:#FAFAFA}
+  .publico div b{display:block;margin-bottom:3px;font-weight:600}
+
+  /* Sesiones */
+  .sesion{border:1.5px solid var(--linea);border-radius:13px;padding:22px 24px;margin-bottom:14px;position:relative;transition:border-color .15s}
+  .sesion:hover{border-color:var(--naranja)}
+  .sesion .num{position:absolute;top:-12px;left:18px;background:var(--naranja);color:#fff;font-family:'Archivo';font-weight:800;font-size:.75rem;padding:3px 12px;border-radius:6px;letter-spacing:.05em}
+  .sesion h3{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.08rem;margin-bottom:6px;margin-top:4px}
+  .sesion .dia{font-size:.8rem;color:var(--naranja);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+  .sesion p{font-size:.93rem;color:#444;margin-top:7px}
+  .nota-contenido{font-size:.85rem;color:var(--gris);font-style:italic;margin-top:14px}
+  .compromiso{margin-top:18px;background:var(--crema);border:1.5px solid var(--naranja);border-radius:13px;padding:18px 22px;font-size:.92rem;color:#444}
+  .compromiso b{display:block;color:var(--tinta);margin-bottom:4px;font-weight:600}
+
+  /* Bio */
+  .bio{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+  .bio-foto{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--naranja);flex:none}
+  .bio-texto{flex:1;min-width:240px}
+  .bio-texto>b{font-family:'Archivo';font-weight:800;font-size:1.15rem;display:block}
+  .bio-rol{font-size:.82rem;color:var(--naranja);font-weight:600;text-transform:uppercase;letter-spacing:.06em;display:block;margin:2px 0 10px}
+  .bio-texto p{font-size:.93rem;color:#444}
+
+  /* FAQ */
+  .faq{border:1px solid var(--linea);border-radius:11px;margin-bottom:10px;overflow:hidden}
+  .faq summary{padding:15px 18px;font-weight:600;font-size:.94rem;cursor:pointer;list-style:none;position:relative}
+  .faq summary::after{content:'+';position:absolute;right:18px;top:12px;font-family:'Archivo';font-weight:700;font-size:1.2rem;color:var(--naranja)}
+  .faq[open] summary::after{content:'–'}
+  .faq p{padding:0 18px 15px;font-size:.9rem;color:#444}
+  .confianza{margin-top:20px;font-size:.92rem;color:var(--gris)}
+  .confianza a{color:var(--naranja);font-weight:600}
+
+  /* Incluye */
+  .incluye{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  .incluye div{background:var(--crema);border:1px solid #F3D7C4;border-radius:11px;padding:16px 18px;font-size:.9rem}
+  .incluye div b{display:block;font-weight:600;margin-bottom:3px}
+
+  /* ---------- Inversión ---------- */
+  .inversion{background:var(--tinta);border-radius:18px;padding:34px 28px;color:#fff}
+  .inversion .titulo-sec{color:#fff}
+  .precios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0}
+  .precio{border:1.5px solid #4A4A4A;border-radius:13px;padding:20px 22px}
+  .precio.activo{border-color:var(--naranja);background:rgba(255,88,54,.1)}
+  .precio .tag{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#BBB}
+  .precio.activo .tag{color:var(--naranja)}
+  .precio .valor{font-family:'Archivo';font-weight:850;font-size:2rem;font-variant-numeric:tabular-nums;margin:6px 0 2px}
+  .precio .hasta{font-size:.83rem;color:#CCC}
+  .precio .vencido{font-size:.78rem;color:#999;text-decoration:line-through}
+  .pago-unico{font-size:.85rem;color:#CCC;margin-bottom:22px}
+  #countdown{font-size:.86rem;color:var(--naranja);font-weight:600;margin-top:6px;font-variant-numeric:tabular-nums}
+
+  .cuentas{border-top:1px solid #4A4A4A;padding-top:22px;margin-top:6px}
+  .cuentas h4{font-family:'Archivo';font-weight:700;font-size:1rem;margin-bottom:14px}
+  .cuenta{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#3A3A3A;border-radius:10px;padding:13px 16px;margin-bottom:10px;flex-wrap:wrap}
+  .cuenta .lbl{font-size:.78rem;color:#BBB;display:block}
+  .cuenta .num{font-family:'Archivo';font-weight:700;font-size:1.05rem;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+  .copiar{background:transparent;border:1.5px solid var(--naranja);color:var(--naranja);font-family:'Inter';font-weight:600;font-size:.8rem;padding:7px 14px;border-radius:8px;cursor:pointer;transition:background .12s,color .12s}
+  .copiar:hover{background:var(--naranja);color:#fff}
+  .copiar:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .pasos{margin-top:20px;font-size:.9rem;color:#DDD}
+  .pasos b{color:#fff}
+  .pasos ol{margin:8px 0 0 20px}
+  .pasos li{margin-bottom:5px}
+  .por-que-datos{margin-top:14px;background:rgba(255,88,54,.12);border-left:3px solid var(--naranja);border-radius:0 8px 8px 0;padding:11px 14px;font-size:.86rem;color:#EEE}
+  .btn-comprobante{margin-top:18px;width:100%;font-size:.95rem}
+
+  /* CTA final */
+  .cta-final{text-align:center;padding:50px 0 44px}
+  .cta-final h2{font-family:'Archivo';font-variation-settings:'wdth' 75;font-weight:850;font-size:clamp(1.4rem,4.5vw,2rem);margin-bottom:8px}
+  .cta-final p{color:var(--gris);margin-bottom:24px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--linea);padding:22px 0 90px;text-align:center;font-size:.82rem;color:var(--gris)}
+
+  /* Barra fija móvil */
+  .barra-fija{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--linea);padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:50;box-shadow:0 -4px 18px rgba(0,0,0,.07)}
+  .barra-fija .p{font-size:.78rem;color:var(--gris);line-height:1.3}
+  .barra-fija .p b{display:block;font-family:'Archivo';font-weight:800;font-size:1.05rem;color:var(--tinta)}
+  .barra-fija .btn{padding:11px 20px;font-size:.9rem}
+  @media(min-width:760px){.barra-fija{display:none}footer{padding-bottom:26px}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="marca"><span class="b">B</span> Dairo Borrero Chávez · Contador Público</div>
+</header>
+
+<div class="hero wrap">
+  <span class="eyebrow">Taller en vivo por Zoom · 3 sesiones</span>
+  <h1>Declaración de Renta<br>Personas Naturales <span class="anio">AG&nbsp;2025</span></h1>
+  <div class="casilla">
+    <p>Llenar el formulario es la consecuencia. <em>El criterio profesional es el producto.</em> Aquí aprendes el concepto detrás de cada casilla del formulario 210.</p>
+  </div>
+  <div class="datos-hero">
+    <span class="chip">📅 <strong>Lun 27 — Mié 29 de julio</strong> · jueves 30 de refuerzo si el grupo lo necesita</span>
+    <span class="chip">🕖 7:00 a 9:30 pm</span>
+    <span class="chip">💻 En vivo por Zoom</span>
+    <span class="chip">🎥 Con grabaciones</span>
+  </div>
+  <a class="btn" href="https://wa.me/573014509375?text=Hola%20Dairo,%20quiero%20mi%20cupo%20del%20taller%20de%20renta" target="_blank" rel="noopener">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+    Reservar mi cupo por WhatsApp
+  </a>
+</div>
+
+<section class="wrap">
+  <h2 class="titulo-sec">¿Para quién es este taller?</h2>
+  <div class="raya"></div>
+  <div class="publico">
+    <div><b>Contadores recién egresados</b>que van a enfrentar su primera temporada de renta.</div>
+    <div><b>Contadores con poca experiencia</b>en declaraciones de personas naturales y quieren hacerlo con criterio.</div>
+    <div><b>Profesionales con dudas</b>que llenan el formulario pero quieren entender el porqué de cada dato.</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="titulo-sec">Las 3 sesiones</h2>
+  <p class="sub-sec">Seguimos el orden natural del formulario 210, pero enseñando el concepto — con el Estatuto Tributario en la mano y ejemplos reales.</p>
+
+  <div class="sesion">
+    <span class="num">SESIÓN 1</span>
+    <h3>Los cimientos: quién declara y el patrimonio</h3>
+    <span class="dia">Lunes 27 de julio</span>
+    <p>Obligados a declarar, residencia fiscal (¿formulario 210 o 110?) y el patrimonio como fotografía a 31 de diciembre: cómo valorar cada activo, los reajustes fiscales, los pasivos aceptables y cómo justificar el incremento patrimonial ante la DIAN.</p>
+  </div>
+
+  <div class="sesion">
+    <span class="num">SESIÓN 2</span>
+    <h3>El corazón: el ingreso y la cédula general</h3>
+    <span class="dia">Martes 28 de julio</span>
+    <p>Qué es (y qué NO es) un ingreso, el sistema cedular, las rentas de trabajo y el punto que más confunde: el independiente — ¿renta exenta del 25% o costos y gastos? Deducciones certificadas y los límites que todo declarante debe dominar.</p>
+  </div>
+
+  <div class="sesion">
+    <span class="num">SESIÓN 3</span>
+    <h3>Liquidar con criterio: ganancias ocasionales y el cierre</h3>
+    <span class="dia">Miércoles 29 de julio</span>
+    <p>Vendió el carro, vendió la casa, recibió una herencia: ganancias ocasionales y sus exenciones. Dividendos esenciales, liquidación del impuesto, retenciones y el anticipo de renta que casi todos calculan mal.</p>
+  </div>
+
+  <p class="nota-contenido">El temario detallado, con las fuentes normativas de cada tema, se entrega a los inscritos.</p>
+
+  <div class="compromiso">
+    <b>🤝 Mi compromiso: salimos cuando el tema quede claro.</b>
+    Si un tema lo amerita, la sesión se extiende hasta las 10:00 pm, y si el grupo lo necesita, habilitamos una sesión de refuerzo el jueves 30 de julio — sin costo adicional.
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="titulo-sec">Tu inscripción incluye</h2>
+  <div class="raya"></div>
+  <div class="incluye">
+    <div><b>🎥 Grabaciones</b>Acceso a las grabaciones de las 3 sesiones.</div>
+    <div><b>📚 Grupo de estudio</b>Grupo de WhatsApp con normativa, conceptos DIAN y jurisprudencia.</div>
+    <div><b>🛠️ Herramientas de regalo</b>Herramientas de trabajo para tu ejercicio profesional.</div>
+    <div><b>📜 Certificado</b>Certificado digital de asistencia al finalizar.</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="titulo-sec">¿Quién dicta el taller?</h2>
+  <div class="raya"></div>
+  <div class="bio">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAHgAeADASIAAhEBAxEB/8QAHQABAAEEAwEAAAAAAAAAAAAAAAECAwQFBgcICf/EAEUQAAEDAgQDBQYEBAQEBQUAAAEAAgMEEQUGEiEHMUETIlFhcQgUMoGRoSNCUrEVYoLBM3LR8BYXJOElNEOisnN1g5Kj/8QAGgEBAAMBAQEAAAAAAAAAAAAAAAECAwQFBv/EAC8RAQACAgEDAwMCBAcAAAAAAAABAgMRBBIhMQUTQSIyUYGxFCNh0SRCUqHB4fD/2gAMAwEAAhEDEQA/APc6IiAiJ6ICdURAREQOqIiAiIgIiICIiAnREQEREBERAREQEROiAiIgIiICIiAiIgIiICJ1RATqiICIiAiJ1QEREBERAREQEREBERA6IiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgJ0REBE6ogIidEBERAREQEREBERAREQEREBOQREBERAREQERED0REQEREBERAREQEREBERAREQEROiAiIgdU6oiAiIgIiICInVAREQEREBE9UQNkREBETogIiICIiAiIgJ0TqiAiIgeSInRAREQERQglQpRAREQEREBERAREQEREBERAREQEREBERAREQEREBERATqidUBERBClE6ICIiAiIgIidUBERAREQEREBERAREQEREBETogdUTmiAifJEBES6AiIgIiICJ1RAREQEREBEuiAiIgIiICIiAiIgIiIGyIiAiIgIiICIiAiIgIiICIiAnREQE5ooQT0RE6oCdURARFCCSnREQEUJ80BSoUoChEQSihEEqETpsglFCIJTqoRBKjoiIJRQiCUUKUEKeiJ1QERQglERAREQEREBERA6oiICdUTmgIiICIiAiIgIiICIoQSifJEBETqgIijqglERARQp6IIUqE9UBSoRBKfJQiAiIgIiICIiAiIgIiICIiAiIglQiICIiCUUJ1QSiIgIiICIiB0REQEREBERAREQEREDqiIgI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" alt="Dairo Borrero Chávez, Contador Público" class="bio-foto">
+    <div class="bio-texto">
+      <b>Dairo Borrero Chávez</b>
+      <span class="bio-rol">Contador Público · Especialista en Gestión Tributaria</span>
+      <p>13 años de experiencia en contabilidad e impuestos. Contador Público de la Universidad del Atlántico y Especialista en Gestión Tributaria de la Universidad de la Costa (CUC). Su enfoque es 100% tributario: trabaja impuestos nacionales y distritales para PYMEs y personas naturales, con especial dominio en renta de personas naturales, Régimen Simple de Tributación, contratos de colaboración empresarial, procedimiento tributario y planeación fiscal. Asesora tanto a empresas como a otros contadores. Comparte contenido tributario con su comunidad en <b>@dairo_impuestos</b> (Instagram, TikTok y YouTube), con transmisiones en vivo cada semana.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="inversion">
+  <div class="inversion">
+    <h2 class="titulo-sec">Inversión</h2>
+    <p class="pago-unico">Pago único por transferencia. No manejamos cuotas. <b style="color:var(--naranja)">Cupos limitados.</b></p>
+    <div class="precios">
+      <div class="precio activo" id="precio-promo">
+        <span class="tag">Precio de lanzamiento</span>
+        <div class="valor">$220.000</div>
+        <div class="hasta">Pagando hasta el domingo <b>19 de julio</b></div>
+        <div id="countdown"></div>
+      </div>
+      <div class="precio" id="precio-full">
+        <span class="tag">Precio regular</span>
+        <div class="valor">$250.000</div>
+        <div class="hasta">Del 20 al 27 de julio</div>
+      </div>
+    </div>
+
+    <div class="cuentas">
+      <h4>Datos para tu pago</h4>
+      <div class="cuenta">
+        <div><span class="lbl">Llave Bre-B</span><span class="num">3014509375</span></div>
+        <button class="copiar" onclick="copiar('3014509375',this)">Copiar</button>
+      </div>
+      <div class="cuenta">
+        <div><span class="lbl">Bancolombia · Cuenta de ahorros · Dairo Borrero Chávez</span><span class="num">773-963027-16</span></div>
+        <button class="copiar" onclick="copiar('77396302716',this)">Copiar</button>
+      </div>
+      <div class="pasos">
+        <b>Para confirmar tu cupo:</b>
+        <ol>
+          <li>Realiza la transferencia.</li>
+          <li>Envía al WhatsApp <b>301 450 9375</b> (sí, el mismo número de la llave Bre-B) en un solo mensaje: el <b>comprobante</b>, tu <b>nombre completo</b> y tu <b>correo electrónico</b>.</li>
+          <li>Recibirás tu link personal de Zoom y el acceso al grupo del taller. ✅</li>
+        </ol>
+        <p class="por-que-datos">📌 Tu nombre completo es el que aparecerá en tu <b>certificado</b>, y a tu correo llegará tu <b>link personal de Zoom</b> — revisa que ambos queden bien escritos.</p>
+        <a class="btn btn-comprobante" href="https://wa.me/573014509375?text=Hola%20Dairo,%20ya%20pagu%C3%A9%20el%20taller%20de%20renta%20%E2%9C%85%20Te%20env%C3%ADo%20mi%20comprobante,%20nombre%20completo%20y%20correo:" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+          Ya pagué — enviar mi comprobante
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="titulo-sec">Preguntas frecuentes</h2>
+  <div class="raya"></div>
+  <details class="faq"><summary>¿Quedan grabaciones de las sesiones?</summary><p>Sí. Cada sesión queda grabada y disponible para los inscritos. Pero el mayor valor está en el vivo: ahí puedes hacer tus preguntas y las resolvemos en el momento.</p></details>
+  <details class="faq"><summary>¿Sirve si nunca he elaborado una declaración de renta?</summary><p>Es justo para ti. El taller está diseñado para contadores recién egresados y profesionales que van a elaborar sus primeras declaraciones — empezamos por los conceptos, no por las casillas.</p></details>
+  <details class="faq"><summary>¿Se puede pagar en cuotas?</summary><p>No, el pago es único por transferencia (llave Bre-B o Bancolombia). Así mantenemos el precio bajo y la logística simple.</p></details>
+  <details class="faq"><summary>¿Entregan certificado?</summary><p>Sí, certificado digital de asistencia al finalizar el taller, a nombre de quien registres en tu inscripción.</p></details>
+  <details class="faq"><summary>¿Hasta cuándo puedo inscribirme?</summary><p>Hasta el lunes 27 de julio antes de la primera sesión, sujeto a disponibilidad de cupos.</p></details>
+  <p class="confianza">¿Tienes una duda antes de pagar? <a href="https://wa.me/573014509375?text=Hola%20Dairo,%20tengo%20una%20duda%20sobre%20el%20taller%20de%20renta" target="_blank" rel="noopener">Escríbeme primero por WhatsApp</a> y te la resuelvo con gusto.</p>
+</section>
+
+<div class="cta-final wrap">
+  <h2>Deja de llenar casillas.<br>Empieza a elaborar declaraciones.</h2>
+  <p>Terminas el taller el 29 de julio — con los conceptos frescos para la temporada de vencimientos que arranca el 12 de agosto.</p>
+  <a class="btn" href="https://wa.me/573014509375?text=Hola%20Dairo,%20quiero%20mi%20cupo%20del%20taller%20de%20renta" target="_blank" rel="noopener">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+    Quiero mi cupo
+  </a>
+</div>
+
+<footer>
+  @dairo_impuestos · Dairo Borrero Chávez · Contador Público · WhatsApp 301 450 9375
+</footer>
+
+<div class="barra-fija">
+  <div class="p" id="barra-precio"><b>$220.000</b>hasta el 19 de julio</div>
+  <a class="btn" href="https://wa.me/573014509375?text=Hola%20Dairo,%20quiero%20mi%20cupo%20del%20taller%20de%20renta" target="_blank" rel="noopener">Reservar cupo</a>
+</div>
+
+<script>
+  function copiar(texto, btn){
+    navigator.clipboard.writeText(texto).then(function(){
+      var t = btn.textContent;
+      btn.textContent = '¡Copiado!';
+      setTimeout(function(){ btn.textContent = t; }, 1800);
+    });
+  }
+
+  // Cambio automático de precio y cuenta regresiva (hora Colombia, UTC-5)
+  (function(){
+    var finPromo = new Date('2026-07-20T00:00:00-05:00');
+    var promo = document.getElementById('precio-promo');
+    var full = document.getElementById('precio-full');
+    var barra = document.getElementById('barra-precio');
+    var cd = document.getElementById('countdown');
+
+    function tick(){
+      var ahora = new Date();
+      var resta = finPromo - ahora;
+      if (resta <= 0){
+        promo.classList.remove('activo');
+        promo.querySelector('.hasta').innerHTML = '<span class="vencido">Promoción finalizada</span>';
+        cd.textContent = '';
+        full.classList.add('activo');
+        barra.innerHTML = '<b>$250.000</b>hasta el 27 de julio';
+        return;
+      }
+      var d = Math.floor(resta/86400000);
+      var h = Math.floor(resta%86400000/3600000);
+      var m = Math.floor(resta%3600000/60000);
+      cd.textContent = '⏳ Quedan ' + d + 'd ' + h + 'h ' + m + 'm de este precio';
+      setTimeout(tick, 30000);
+    }
+    tick();
+  })();
+</script>
+</body>
+</html>
